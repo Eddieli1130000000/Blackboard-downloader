@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+env/
+ENV/
+
+# Environment Variables (contains credentials)
+.env
+
+# Course Data and Cache
+PolyU_Course_Materials/
+cache.json
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+.serena/
