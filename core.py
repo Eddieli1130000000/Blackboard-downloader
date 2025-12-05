@@ -29,7 +29,7 @@ load_dotenv()
 
 # ==================== CONFIGURATION ====================
 BASE_URL = "https://learn.polyu.edu.hk"
-OUTPUT_DIR = "PolyU_Course_Materials"
+OUTPUT_DIR = "Course_Materials"
 CACHE_FILE = "cache.json"
 
 # URL patterns for identifying file types

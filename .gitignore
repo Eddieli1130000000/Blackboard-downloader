@@ -24,3 +24,26 @@ cache.json
 .vscode/
 .idea/
 .serena/
+*.swp
+*.swo
+*~
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Downloads folder (if created by app)
+Course_Materials/
